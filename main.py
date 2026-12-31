@@ -11,6 +11,7 @@ BATCHES = [
     ("041-060", "Password and system utilities", "tools_041_060.py"),
     ("061-080", "Cyber education and system tools", "tools_061_080.py"),
     ("081-100", "Extra security and file utilities", "tools_081_100.py"),
+    ("101-120", "Text and data utilities", "tools_101_120.py"),
 ]
 
 def main():
